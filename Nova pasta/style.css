@@ -1,0 +1,39 @@
+* {
+    margin-left: 25%;
+    margin-right: 25%;
+    
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height: 200px;
+    border-radius: 10%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave na imagem */
+}
+
+.cointainer {
+    margin-top: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button {
+
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #ffffff; /* Efeito de hover no botão */
+}
+
+button:active {
+    background-color: #646464; /* Efeito ao pressionar o botão */
+}
+
+#input:focus {
+    outline: none;
+    border-color: #545454; /* Cor de destaque no foco */
+}
